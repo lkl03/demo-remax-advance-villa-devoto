@@ -1,2 +1,7 @@
-# demo-remax-advance-villa-devoto
-Demo web para REMAX ADVANCE Villa Devoto — diseñada por eterlab.
+# REMAX ADVANCE Villa Devoto
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
